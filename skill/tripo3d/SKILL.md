@@ -23,5 +23,6 @@ metadata:
 # Tripo3D
 
 Use this skill for Tripo 3D generation jobs. It submits tasks, reads task
-status, and downloads completed model outputs. Local image upload is deliberately
-not bundled; pass public image URLs or tokens until upload flows are needed.
+status, and downloads completed model outputs. For image tasks, pass a public
+image URL via `image_url`, or at least two public URLs via `image_urls` for a
+multiview task. Local image upload and image token inputs are not supported.
