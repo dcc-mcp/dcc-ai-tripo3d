@@ -53,9 +53,9 @@ Only after the user explicitly confirms the update:
 dcc-mcp-cli update apply --yes
 ```
 
-`update apply` downloads and stages the latest CLI. A later eligible command
-may apply the staged update at startup; `--version`, `--help`, `update inspect`,
-`update discover`, and `doctor` do not apply it. `--no-update-maintenance` also
+`update apply` downloads and stages the latest CLI. In CLI v0.23.3, a later
+eligible command may apply the staged update at startup; `--version`, `--help`,
+`update inspect`, `update discover`, and `doctor` do not apply it. `--no-update-maintenance` also
 skips automatic application. This does not update a running `dcc-mcp-server`;
 update that server in its own environment.
 
