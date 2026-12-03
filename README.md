@@ -52,7 +52,7 @@ Keep an official build current through the release manifest:
 dccmcp update check
 ```
 
-Only after the user explicitly confirms the update:
+Check, download, and stage an available update in one step:
 
 ```bash
 dccmcp update
