@@ -53,9 +53,11 @@ Only after the user explicitly confirms the update:
 dcc-mcp-cli update apply --yes
 ```
 
-`update apply` downloads and stages the latest CLI for the next launch. It
-does not update a running `dcc-mcp-server`; update that server in its own
-environment.
+`update apply` downloads and stages the latest CLI. A later eligible command
+may apply the staged update at startup; `--version`, `--help`, `update inspect`,
+`update discover`, and `doctor` do not apply it. `--no-update-maintenance` also
+skips automatic application. This does not update a running `dcc-mcp-server`;
+update that server in its own environment.
 
 Use `--require-gateway` for task calls so Gateway audit/stats records them.
 This fails closed instead of falling back to direct MCP. Choose one stable
