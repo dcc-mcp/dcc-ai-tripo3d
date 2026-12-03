@@ -96,8 +96,11 @@ The scripts call the Tripo OpenAPI directly with Python stdlib. Set
 
 ## Install
 
+Use the official marketplace catalog (enabled by default). Inspect the entry
+to check its pinned source revision before installation:
+
 ```bash
-dccmcp marketplace add dcc-mcp/dcc-ai-tripo3d
+dccmcp marketplace inspect dcc-ai-tripo3d
 dccmcp marketplace install dcc-ai-tripo3d
 ```
 
